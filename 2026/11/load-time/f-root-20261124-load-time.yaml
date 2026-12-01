@@ -1,0 +1,9 @@
+---
+metric: load-time
+service: f.root-servers.net
+start-period: 2026-11-24T00:00:00Z
+time:
+  '2026112400': 42
+  '2026112401': 44
+  '2026112402': 75
+version: rssac002v5
