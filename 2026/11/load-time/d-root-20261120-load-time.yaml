@@ -1,0 +1,11 @@
+---
+version: rssac002v4
+service: d.root-servers.net
+start-period: 2026-11-20T00:00:00Z
+end-period: 2026-11-20T23:59:59Z
+metric: load-time
+time:
+   2026112000: 34
+   2026112001: 37
+   2026112002: 35
+   2026112003: 35

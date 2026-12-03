@@ -1,0 +1,10 @@
+---
+version: rssac002v3
+service: i.root-servers.net
+start-period: '2026-11-20T00:00:00Z'
+metric: load-time
+time:
+  2026112000: 11
+  2026112001: 26
+  2026112002: -1795206063
+  2026112003: 852

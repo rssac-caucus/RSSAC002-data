@@ -1,0 +1,21 @@
+---
+service: h.root-servers.net
+metric: traffic-volume
+version: rssac002v5
+start-period: 2026-11-24T00:00:00Z
+dns-udp-queries-received-ipv4: 6063514155
+dns-udp-queries-received-ipv6: 2156698078
+dns-tcp-queries-received-ipv4: 50019366
+dns-tcp-queries-received-ipv6: 20105784
+dns-udp-responses-sent-ipv4: 6045988744
+dns-udp-responses-sent-ipv6: 2156665473
+dns-tcp-responses-sent-ipv4: 50059917
+dns-tcp-responses-sent-ipv6: 20178391
+h-dns-quic-queries-received-ipv4: 16149
+h-dns-quic-queries-received-ipv6: 11
+h-dns-tls-queries-received-ipv4: 3766191172
+h-dns-tls-queries-received-ipv6: 195298585
+h-dns-quic-responses-sent-ipv4: 16148
+h-dns-quic-responses-sent-ipv6: 11
+h-dns-tls-responses-sent-ipv4: 3766169518
+h-dns-tls-responses-sent-ipv6: 195297755
