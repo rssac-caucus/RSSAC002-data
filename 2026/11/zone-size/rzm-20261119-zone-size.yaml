@@ -1,0 +1,10 @@
+---
+version: rssac002v5
+service: root-servers.net
+start-period: '2026-11-19T00:00:00Z'
+metric: zone-size
+size:
+  2026111900: 1346901
+  2026111901: 1346911
+  2026111902: 1346911
+  2026111903: 1346827

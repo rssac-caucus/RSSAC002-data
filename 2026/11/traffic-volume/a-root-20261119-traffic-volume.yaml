@@ -1,0 +1,13 @@
+---
+version: rssac002v5
+service: a.root-servers.net
+start-period: '2026-11-19T00:00:00Z'
+metric: traffic-volume
+dns-udp-queries-received-ipv4: 6560337785
+dns-udp-queries-received-ipv6: 1932367016
+dns-tcp-queries-received-ipv4: 532919397
+dns-tcp-queries-received-ipv6: 27014701
+dns-udp-responses-sent-ipv4: 6464501237
+dns-udp-responses-sent-ipv6: 1929111944
+dns-tcp-responses-sent-ipv4: 532875605
+dns-tcp-responses-sent-ipv6: 27926639
