@@ -39,8 +39,8 @@ GetOptions (
 	"span=i" => \$SPAN,
 	"start-date=s" => \$START_DATE,
 	"stop-date=s" => \$STOP_DATE,
-	"letters=s" => \@LETTERS,
-	"metrics=s" => \@METRICS,
+	"letters=s@" => \@LETTERS,
+	"metrics=s@" => \@METRICS,
 	"debug" => \$DEBUG,
 ) or die "usage: $0 --skip daysago --span days | --start-date yyyy-mm-dd --stop-date yyyy-mm-dd\n\t--letters x --metrics metric --debug\n";
 
