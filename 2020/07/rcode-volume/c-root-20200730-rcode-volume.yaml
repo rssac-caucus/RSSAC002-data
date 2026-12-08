@@ -3,7 +3,6 @@ version: rssac002v4
 service: c.root-servers.net
 start-period: 2020-07-30T00:00:00Z
 metric: rcode-volume
-rcodes:
 0: 1905827018
 1: 1083479
 3: 5353742827

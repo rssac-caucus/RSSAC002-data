@@ -1,9 +1,8 @@
 ---
 version: rssac002v3
 service: m.root-servers.net
-start-period: '2019-08-23T00:00:00Z'
+start-period: 2019-08-23T00:00:00Z
 metric: rcode-volume
-rcodes:
 0: 1726669637
 1: 1081568
 2: 119919
