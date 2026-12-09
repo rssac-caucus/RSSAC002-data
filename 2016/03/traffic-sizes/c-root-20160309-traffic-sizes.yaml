@@ -3,7 +3,7 @@ service: c.root-servers.net
 start-period: '2016-03-09T00:00:00Z'
 end-period: '2016-03-09T23:59:59Z'
 metric: traffic-sizes
-tcp-query-sizes:
+tcp-request-sizes:
   0-15: 6394
   16-31: 7659528
   32-47: 42633677
@@ -102,7 +102,7 @@ tcp-response-sizes:
   2880-2895: 32
   2912-2927: 2
   4368-4383: 3324
-udp-query-sizes:
+udp-request-sizes:
   0-15: 168
   16-31: 249403474
   32-47: 1732712271
